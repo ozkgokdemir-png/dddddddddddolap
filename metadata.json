@@ -1,0 +1,5 @@
+{
+  "name": "Mutfak Vizyonu",
+  "description": "Buzdolabınızın bir fotoğrafını çekin; bu yapay zeka destekli mutfak asistanı malzemeleri tanımlayacak, kişiselleştirilmiş tarifler önerecek, sesli okuma işlevine sahip adım adım pişirme talimatları sunacak ve eksik malzemeler için bir alışveriş listesi oluşturmanıza yardımcı olacaktır.",
+  "requestFramePermissions": []
+}
